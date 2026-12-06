@@ -11,4 +11,4 @@
 [submodule "utilscidados"]
 	path = utilscidados
 	url = https://github.com/inspercidades/utilscidados
-	branch = *release
+	branch = v0.2.0
