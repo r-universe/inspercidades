@@ -8,3 +8,7 @@
 [submodule "insperplot"]
 	path = insperplot
 	url = https://github.com/inspercidades/insperplot
+[submodule "utilscidados"]
+	path = utilscidados
+	url = https://github.com/inspercidades/utilscidados
+	branch = *release
